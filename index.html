@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>羊毛情报中心 · 中国大陆版 | 大陆直连 · 国内可用</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F5F3; --surface:#FFFFFF; --surface2:#EEF0EC; --ink:#101410; --muted:#5B665B; --line:#DDE2DB;
+  --accent:#0F6B3A; --accent2:#D97706; --gold:#B45309; --red:#B91C1C; --blue:#1D4ED8;
+  --chip:#E8EEE9;
+  --shadow:0 8px 28px rgba(16,20,16,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0B0F0C; --surface:#141A15; --surface2:#1A221B; --ink:#EEF2ED; --muted:#9AA99C; --line:#263028; --chip:#1E2A20; --shadow:0 8px 28px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans SC",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",monospace}
+.topbar{background:#0B0F0C;color:#E7EDE7;border-bottom:3px solid #C8102E}
+.topbar-inner{max-width:1180px;margin:0 auto;padding:14px 16px 12px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:flex-start}
+.mark{width:44px;height:44px;background:#C8102E;color:#fff;display:grid;place-items:center;font-weight:900;font-size:22px;border-radius:10px;flex-shrink:0}
+.brand h1{margin:0;font-size:18px;letter-spacing:.04em;line-height:1.1}
+.brand p{margin:2px 0 0;font-size:13px;color:#B9C4B9}
+.live{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.hero-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:18px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}}
+.hero h2{margin:0;font-size:28px;line-height:1.15;letter-spacing:-.02em}
+.hero h2 span{color:var(--accent)}
+.hero-desc{color:var(--muted);margin:10px 0 0;font-size:14.5px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{font-size:22px;display:block;line-height:1}
+.stat span{font-size:12px;color:var(--muted)}
+.notice{margin-top:12px;background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;padding:10px 12px;border-radius:12px;font-size:13px}
+@media(prefers-color-scheme:dark){.notice{background:#2A2110;border-color:#5C4512;color:#FDE68A}}
+.controls{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 8px}
+.search-row{display:flex;gap:8px;flex-wrap:wrap}
+.search{flex:1;min-width:200px;display:flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 14px}
+.search input{border:0;outline:0;background:transparent;width:100%;height:44px;font-size:15px;color:var(--ink)}
+select{height:44px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 12px;font-size:14px}
+.cats{display:flex;gap:8px;flex-wrap:wrap;padding:10px 2px 4px}
+.cat{white-space:nowrap;border:1px solid var(--line);background:var(--surface);padding:10px 14px;border-radius:999px;font-size:14px;cursor:pointer;min-height:44px}
+.cat.active{background:#0F6B3A;color:#fff;border-color:#0F6B3A;font-weight:700}
+.cat small{opacity:.75;margin-left:4px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:22px 0 10px;flex-wrap:wrap}
+.section-head h3{margin:0;font-size:19px}
+.section-head p{margin:0;color:var(--muted);font-size:13px}
+.spotlight{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.spotlight{grid-template-columns:1fr}}
+.spot{border-radius:16px;padding:16px;color:#fff;position:relative;overflow:hidden}
+.spot:nth-child(1){background:#0F3D22}
+.spot:nth-child(2){background:#7C2D12}
+.spot:nth-child(3){background:#1E3A5F}
+.spot label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.spot h4{margin:6px 0 4px;font-size:18px;line-height:1.3}
+.spot p{margin:0;font-size:13px;opacity:.9}
+.spot .val{font-size:28px;font-weight:900;margin-top:10px}
+.spot a{display:inline-flex;margin-top:12px;background:#fff;color:#111;padding:9px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;min-height:38px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.card.hidden{display:none}
+.card-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.badge{font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
+.badge.ai{background:#DCFCE7}.badge.cloud{background:#E0E7FF}.badge.create{background:#FCE7F3}.badge.bank{background:#FEF3C7}.badge.software{background:#F3E8FF}.badge.dev{background:#DBEAFE}
+@media(prefers-color-scheme:dark){.badge{color:#EAF0EA}}
+.score{text-align:right}
+.score b{font-size:18px}
+.score span{display:block;font-size:11px;color:var(--muted)}
+.card h4{margin:0;font-size:16px;line-height:1.35}
+.provider{font-size:12px;color:var(--muted)}
+.desc{font-size:13.5px;color:#2B332B}
+@media(prefers-color-scheme:dark){.desc{color:#CBD5CB}}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12.5px}
+.meta div{background:var(--surface2);border-radius:10px;padding:8px 9px}
+.meta dt{color:var(--muted);font-size:11px}
+.meta dd{margin:2px 0 0;font-weight:600}
+.warn{font-size:12.5px;background:#FFF7ED;border:1px solid #FED7AA;padding:8px 10px;border-radius:10px;color:#7C2D12}
+@media(prefers-color-scheme:dark){.warn{background:#2A1A0E;color:#FDBA74;border-color:#5C3312}}
+.card-foot{margin-top:auto;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:999px;background:#111827;color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;border:1px solid #111827}
+@media(prefers-color-scheme:dark){.btn{background:#F59E0B;color:#111;border-color:#F59E0B}}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.verified{font-size:11px;color:var(--muted)}
+.workflow{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:760px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--surface2)}
+.step b{font-size:13px}
+.step p{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
+.step i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:11px;background:#111;color:#FDE68A;padding:2px 6px;border-radius:999px}
+.archive{opacity:.92}
+.archive .card{background:var(--surface2)}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px;background:var(--surface);display:none}
+footer{margin:26px 0 10px;color:var(--muted);font-size:12.5px;line-height:1.7}
+footer a{text-decoration:underline}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="mark">羊</div>
+      <div>
+        <h1>羊毛情报中心 · 中国大陆版</h1>
+        <p>全部链接大陆直连 · 全部资源大陆可用 · 不用梯子</p>
+      </div>
+    </div>
+    <div class="live">
+      <span class="pill"><span class="dot"></span> 大陆版快照 · 已按国内可用重核</span>
+      <span class="pill mono">快照 2026-11-27 21:45 CST</span>
+      <span class="pill">已下架：美国限定 / 大陆打不开的 15 条</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">China Mainland Edition · Direct Access</div>
+        <h2>这一版只收<span>中国大陆能打开、</span><br>大陆身份能办的优惠。</h2>
+        <p class="hero-desc">上一版的 Chase 开户奖、Google 学生包、Binance、Revolut 等在大陆要么打不开、要么没有美国身份办不了，已全部下架（清单在页面底部）。本版六类全换成国内的：国产 AI 与免费 API、阿里云 / 腾讯云 / 华为云、即梦与可灵、国内银行与到港可开的香港银行、WPS 等软件会员、开发者免费额度。每条链接都是大陆可直连的站点，微信里点开就能用。</p>
+        <div class="notice">⚠️ 本页是 <b>2026-11-27 21:45</b> 的静态快照。云服务器价格多为新客首单价，下单前以官网活动页实时价为准；大陆节点建站需 ICP 备案；信用卡请按还款能力理性办理。如需把本页同步一份到 github.io 镜像，在 Muse 里完成 GitHub 应用安装后即可发布。</div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b class="mono" id="statActive">18</b><span>当前有效情报 · 全部大陆可用</span></div>
+        <div class="stat"><b class="mono">7000万+</b><span>最大一笔免费额 · 阿里云百炼 Token</span></div>
+        <div class="stat"><b class="mono" style="color:var(--red)">3 天</b><span>最近截止 · 百炼新客半价 11/30</span></div>
+        <div class="stat"><b class="mono">¥36 起</b><span>云服务器最低年价 · 华为云 Flexus</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTROLS -->
+  <div class="controls" id="deals">
+    <div class="search-row">
+      <label class="search">🔍 <input id="q" type="search" placeholder="搜 阿里云、百炼、即梦、WPS、招行、秒杀…" aria-label="搜索优惠"></label>
+      <select id="sort" aria-label="排序">
+        <option value="value">按价值优先 ↓</option>
+        <option value="deadline">按截止日最近 ↓</option>
+        <option value="score">按推荐分 ↓</option>
+      </select>
+      <select id="region" aria-label="条件筛选">
+        <option value="all">全部条件</option>
+        <option value="cn">大陆直连可用</option>
+        <option value="xinke">新客 / 首单专属</option>
+        <option value="shiming">需实名认证</option>
+        <option value="hk">需到港办理</option>
+      </select>
+    </div>
+    <div class="cats" id="cats">
+      <button class="cat active" data-cat="all">全部 <small>18</small></button>
+      <button class="cat" data-cat="ai">🤖 国产 AI <small>4</small></button>
+      <button class="cat" data-cat="cloud">🖥️ 云服务器 <small>3</small></button>
+      <button class="cat" data-cat="create">🎬 AI 创作 <small>3</small></button>
+      <button class="cat" data-cat="bank">🏦 银行与支付 <small>3</small></button>
+      <button class="cat" data-cat="software">🧩 软件会员 <small>3</small></button>
+      <button class="cat" data-cat="dev">⚡ 开发者额度 <small>2</small></button>
+    </div>
+  </div>
+
+  <!-- SPOTLIGHT -->
+  <div class="section-head">
+    <div><h3>🔥 先薅这 3 个 · 大陆直接办</h3><p>按可得价值 + 门槛综合排序，不是广告位</p></div>
+    <span class="mono" style="font-size:12px;color:var(--muted)">CHINA-FIRST</span>
+  </div>
+  <div class="spotlight">
+    <article class="spot">
+      <label>国产 AI · 免费额度最大</label>
+      <h4>阿里云百炼：新用户 7000 万+ Token 免费领</h4>
+      <p>实名后每款主流模型约 100 万 Token、90 天有效，合计 7000 万+；Token Plan 新客半价只到 11 月 30 日。</p>
+      <div class="val mono">7000万 <span style="font-size:13px;font-weight:400">Token</span></div>
+      <a href="https://developer.aliyun.com/article/1788699" target="_blank" rel="noopener">看领取规则 →</a>
+    </article>
+    <article class="spot">
+      <label>云服务器 · 续费不涨价</label>
+      <h4>阿里云 ECS 99 元 / 年，续费同价锁到 2029 年</h4>
+      <p>2 核 2G / 3M 带宽 / 40G 云盘，新老同享、限购 1 台。国内大厂里少有的「续费还是 99」。</p>
+      <div class="val mono">¥99 <span style="font-size:13px;font-weight:400">/ 年</span></div>
+      <a href="https://developer.aliyun.com/article/1787410" target="_blank" rel="noopener">看配置与续费规则 →</a>
+    </article>
+    <article class="spot">
+      <label>云服务器 · 全场最低价</label>
+      <h4>华为云 Flexus L：36 元 / 年起</h4>
+      <p>2 核 2G / 2M / 40G 盘 / 月流量 100G，原价 ¥395.28。每日 0 点秒杀，新客限购 1 台，活动到 12 月 31 日。</p>
+      <div class="val mono">¥36 <span style="font-size:13px;font-weight:400">/ 年起</span></div>
+      <a href="https://activity.huaweicloud.com/618_promotion/index.html" target="_blank" rel="noopener">去华为云活动页 →</a>
+    </article>
+  </div>
+
+  <!-- GRID -->
+  <div class="section-head">
+    <div><h3>全部情报库 · 中国大陆版</h3><p id="countText">显示 18 条 · 已去重 · 已验大陆可用性 · 点按钮直达（微信内可打开）</p></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">没有符合条件的优惠。试试清空搜索或切换分类。</div>
+
+  <!-- WORKFLOW -->
+  <div class="section-head"><div><h3>这一版的筛选标准</h3><p>换成大陆版后，每条情报多过一道「国内能不能用」的筛子，过不了的直接下架。</p></div></div>
+  <section class="workflow">
+    <div class="steps">
+      <div class="step"><i>01 · DIRECT</i><br><b>大陆直连验证</b><p>链接必须是大陆网络可直接打开的站点（国内云厂商、国产 AI、国内银行等），打不开的海外站不收。</p></div>
+      <div class="step"><i>02 · ELIGIBLE</i><br><b>大陆身份可办</b><p>大陆身份证 / 手机号 / 实名能注册办理才收；只限美国 SSN、美国工资 DD、海外学生身份的一律下架。</p></div>
+      <div class="step"><i>03 · DEDUP</i><br><b>自动去重</b><p>按「商家 + 活动名 + 链接」指纹去重，同一优惠不重复出现。</p></div>
+      <div class="step"><i>04 · DEADLINE</i><br><b>提取截止日</b><p>抓取活动期并换算剩余天数，3 天内标红提醒，如百炼新客半价 11/30 截止。</p></div>
+      <div class="step"><i>05 · HIDDEN</i><br><b>隐藏条件</b><p>单独列出首单资格、续费涨价、备案要求、免费额度不抵扣项等容易踩坑的条款。</p></div>
+      <div class="step"><i>06 · ARCHIVE</i><br><b>不适用归档</b><p>海外限定活动不删除，移入下方归档区并注明下架原因，方便对照。</p></div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <div class="section-head"><div><h3>🗄️ 已下架 · 地区不适用（上一版内容）</h3><p>这些在大陆打不开或办不了，已从有效区移除，仅留记录说明原因</p></div></div>
+  <div class="grid archive">
+    <article class="card">
+      <div class="card-top"><span class="badge ai">已下架 · 地区不适用</span><span class="verified mono">REMOVED 2026-11-27</span></div>
+      <h4>Chase / BofA / Wells Fargo 开户奖励（最高 $900–$3,000）</h4><div class="provider">美国银行 · 上一版「海外银行」类</div>
+      <p class="desc">需美国身份与真实工资 Direct Deposit，大陆居民无法办理，已整类替换为国内银行首刷礼与到港可开的香港 ZA Bank。</p>
+      <div class="card-foot"><span class="verified">替换为：招行首刷礼 / ZA Bank / 首绑立减</span></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="badge ai">已下架 · 地区不适用</span><span class="verified mono">REMOVED 2026-11-27</span></div>
+      <h4>Google AI Pro 学生包 / ChatGPT 军人免费 / Oracle·GCP·AWS 免费层</h4><div class="provider">海外 AI 与海外云 · 上一版内容</div>
+      <p class="desc">相关服务在大陆无法直连或需海外学生 / 军人身份验证，已替换为百炼、火山方舟、DeepSeek 等国产 AI 与阿里云 / 腾讯云 / 华为云国内节点。</p>
+      <div class="card-foot"><span class="verified">替换为：国产 AI 类 / 云服务器类</span></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="badge ai">已下架 · 合规原因</span><span class="verified mono">REMOVED 2026-11-27</span></div>
+      <h4>Binance / Bybit / Coinbase 奖励与 Bybit Card / RedotPay U 卡</h4><div class="provider">Crypto 与 U 卡 · 上一版内容</div>
+      <p class="desc">虚拟货币交易在大陆不受支持、相关平台大陆不可用，U 卡亦不对大陆发行，已整类移除，不再提供此类入口。</p>
+      <div class="card-foot"><span class="verified">替换为：AI 创作类 / 开发者额度类</span></div>
+    </article>
+  </div>
+
+  <footer>
+    <p><b>数据说明：</b>本快照于 2026-11-27 汇总自阿里云开发者社区、腾讯云开发者社区、华为云官方活动页与社区、火山引擎定价复核、京东 WPS 旗舰店活动报道、招商银行信用卡权益复核及香港 ZA Bank 迎新复核等当日可查来源，价值为按官方标价的人民币估算，不构成收益承诺。云服务器秒杀与首单价库存变化快，申请前请再点开链接确认一次。</p>
+    <p><b>风险提示：</b>大陆节点云服务器用于建站需完成 ICP 备案；免费 Token 只抵扣在线推理，知识库、插件、缓存存储等可能单独计费，务必开安心体验 / 预算提醒防自动转付费；信用卡奖励需按活动达标且按时还款；ZA Bank 为香港银行，需到港并符合其开户资格，券包多数有大额交易门槛，先看隐藏条件再决定。</p>
+    <p class="mono">羊毛情报中心 · 中国大陆版 v2.0 · Snapshot 2026-11-27 21:45 CST (Asia/Shanghai) · 6 Categories · All links China-mainland accessible</p>
+  </footer>
+</div>
+
+<script>
+var DEALS=[
+ {cat:"ai",catLabel:"国产 AI",title:"阿里云百炼：新用户 7000 万+ Token 免费",provider:"阿里云 · 通义千问",desc:"实名后每款主流模型约 100 万 Token、90 天有效，合计超 7000 万，含 Qwen 系列及接入的 DeepSeek、GLM、Kimi 等。Token Plan 个人版 Lite 原价 39 元/月，新客半价 19.5 元只到 11/30。",value:1000,valueLabel:"7000万+ Token 免费",score:97,deadline:"2026-11-30",deadlineLabel:"新客半价至 2026-11-30 · 免费额度 90 天",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 阿里云账号",elig:"新用户实名认证",hidden:"免费额度仅限华北2（北京）地域；用专属密钥（sk-sp 开头）调用不消耗免费额度，要用通用密钥；套餐额度按月重置不结转、限购一份、不支持退订。",url:"https://developer.aliyun.com/article/1788699",verified:"2026-11 阿里云开发者社区核验"},
+ {cat:"ai",catLabel:"国产 AI",title:"火山方舟：每模型 50 万 Token + 每日签到 200 万",provider:"火山引擎 · 豆包大模型",desc:"新用户每个模型 50 万 Token 安心体验额度；协作奖励每天签到领 200 万 Token；Doubao-Lite 永久免费不限量。豆包 API 输入约 3–6 元 / 百万 Token。",value:600,valueLabel:"每模型 50万 + 每日 200万 Token",score:94,deadline:"2099-12-31",deadlineLabel:"长期有效 · 每日额度需手动签到",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 火山引擎账号",elig:"个人实名认证 · 无需绑卡领免费额",hidden:"安心体验模式默认关闭、必须手动开启，关闭后无法重开；免费额只抵在线推理，不抵知识库、联网插件、缓存存储；不开安心体验时额度用完自动转按量付费。",url:"https://www.airukou.cn/blog/20052",verified:"2026-11-24 火山引擎官网定价核对"},
+ {cat:"ai",catLabel:"国产 AI",title:"免费对话主力：DeepSeek / 豆包 / Kimi / 腾讯元宝",provider:"深度求索 · 字节 · 月之暗面 · 腾讯",desc:"四家网页与 App 基础对话均免费：DeepSeek 强在推理与代码，豆包强在日常写作与语音，Kimi 强在几十页长文档阅读，元宝能搜公众号内容。大陆手机号注册即用。",value:300,valueLabel:"基础对话 0 元",score:93,deadline:"2099-12-31",deadlineLabel:"长期免费 · 以各 App 内为准",region:"cn",regionLabel:"🇨🇳 大陆直连 · 手机号注册",elig:"大陆手机号注册",hidden:"免费的是对话端；DeepSeek API 按量付费（价格低但要单独充值建 Key）；高峰期 DeepSeek 可能限额，可与豆包轮换用；Kimi 高级功能有会员档。",url:"https://www.ijjyy.com/free-ai-tools-2026/",verified:"2026-11 各官网免费边界核对"},
+ {cat:"ai",catLabel:"国产 AI",title:"四家永久免费 API：智谱 Flash / 百度千帆 / 腾讯混元 Lite / 讯飞星火 Lite",provider:"智谱 · 百度智能云 · 腾讯云 · 科大讯飞",desc:"四家都留了永久免费档：智谱 GLM-Flash 系列全免费（200K 上下文）、千帆 ERNIE-Speed/Lite/Tiny 永久免费、混元 Lite 永久免费、星火 Lite 永久免费，均按并发限速。",value:500,valueLabel:"4 家永久免费档",score:90,deadline:"2099-12-31",deadlineLabel:"长期有效 · 按 QPS 限速",region:"cn shiming",regionLabel:"🇨🇳 大陆直连 · 各云平台账号",elig:"手机号注册 + 实名认证",hidden:"免费档并发严，高峰易触发 429；星火主要走 WebSocket 协议；混元 Lite 超额默认停服（不会自动扣费，这点反而安全）。",url:"https://www.seoml.com/p/a8x82m2h",verified:"2026-11 免费 API 渠道汇总核对"},
+ {cat:"cloud",catLabel:"云服务器",title:"阿里云 ECS 99 元 / 年：续费同价锁到 2029 年",provider:"阿里云 · 经济型 e 实例",desc:"2 核 2G / 3M 固定带宽 / 40G ESSD Entry 云盘，99 元/年，新老同享、续费同价，每个服务年可按 99 元续费一次，活动期至 2029-03-31。另有 2 核 4G 的 u1 实例 199 元/年。",value:900,valueLabel:"¥99 / 年 · 续费同价",score:96,deadline:"2029-03-31",deadlineLabel:"活动至 2029-03-31 · 续费需在期内发起",region:"cn shiming",regionLabel:"🇨🇳 北京 / 杭州 / 上海 / 深圳等国内节点",elig:"实名用户 · 同一时段限购 1 台",hidden:"改配后变更期间续费不再享 99 元，改回原配置可恢复；大陆节点建站需 ICP 备案；99 元含实例+带宽+系统盘，额外云盘与增值服务另收费。",url:"https://developer.aliyun.com/article/1787410",verified:"2026-11 阿里云活动规则核验"},
+ {cat:"cloud",catLabel:"云服务器",title:"腾讯云轻量：38 元秒杀 4 核 4G / 99 元同价续费款",provider:"腾讯云 · Lighthouse",desc:"个人新客每日 10:00、15:00 两场秒杀：4 核 4G / 3M / 40G SSD / 300G 流量 38 元/年（0.5 折）；抢不到可选 99 元同价续费款（2 核 2G / 4M，买 1 年送 3 个月）或 68 元入门款。",value:760,valueLabel:"最低 ¥38 / 年",score:95,deadline:"2026-12-31",deadlineLabel:"双 11 采购季 · 每日两场秒杀",region:"cn shiming xinke",regionLabel:"🇨🇳 广州 / 上海 / 北京等国内节点",elig:"个人产品首单 · 实名认证",hidden:"首单资格含已退款 / 已释放的实例也算买过；秒杀每日限量，抢不到时同配置常态新客价 109 元/年；轻量是套餐制，不支持 VPC 组网，别当 CVM 买。",url:"https://cloud.tencent.com/developer/article/2789100",verified:"2026-11 腾讯云开发者社区核验"},
+ {cat:"cloud",catLabel:"云服务器",title:"华为云 Flexus L：36 元 / 年起（原价 ¥395.28）",provider:"华为云 · Flexus 应用服务器 L 实例",desc:"新客秒杀：2 核 2G / 2M / 40G 系统盘 / 100G 月流量 36 元/年；流量要多选 98 元档（3M / 400G 月流量，原价 ¥660.36）。每日 0 点限量，活动 11/1–12/31。",value:560,valueLabel:"¥36 / 年起 · 省 ¥359",score:92,deadline:"2026-12-31",deadlineLabel:"2026-12-31 截止 · 每日 0 点秒杀",region:"cn shiming xinke",regionLabel:"🇨🇳 华北-北京四等国内节点",elig:"V0 新客专享 · 限购 1 台",hidden:"活动价不适用于续费，第二年按当期官网价（同配置官网年付约 ¥329 起）；超流量包后 0.8 元/GB；规格只能整体升套餐，不能单升 CPU 或带宽。",url:"https://activity.huaweicloud.com/618_promotion/index.html",verified:"2026-11 华为云官方活动页核验"},
+ {cat:"create",catLabel:"AI 创作",title:"即梦 AI：每日免费积分出图出片",provider:"字节跳动 · 剪映旗下",desc:"官方口径每天最多可领 150 个免费积分，图像类约 3 积分一次（约 50 次/天），当日用完次日重置。中文与国风素材是强项，适合公众号配图与短视频素材。",value:240,valueLabel:"每日最高 150 积分",score:89,deadline:"2099-12-31",deadlineLabel:"长期 · 每日重置不累计",region:"cn",regionLabel:"🇨🇳 大陆直连 · 手机号登录",elig:"手机号注册即用",hidden:"视频类单次消耗远高于图像，官方未明示具体数；商用授权协议未明示结论，正式商用前建议向平台确认具体用途。",url:"https://baipiaoji.com/which-free-image-tool-gives-the-most",verified:"2026-08 官方协议与功能页核实 · 11-27 链接巡检"},
+ {cat:"create",catLabel:"AI 创作",title:"可灵 AI：每日登录送 66 灵感值",provider:"快手 · Kling",desc:"非会员每日登录得 66 灵感值，约够 6 条 5 秒标准模式视频，视频与图片生成都能用。大陆手机号在官网或快影 App 注册，每天登录领取。",value:240,valueLabel:"每日 66 灵感值",score:88,deadline:"2099-12-31",deadlineLabel:"长期 · 每日登录领取",region:"cn",regionLabel:"🇨🇳 大陆直连 · 无需额外网络设置",elig:"手机号注册 · 每日登录",hidden:"灵感值当日不用不累计；免费产出带水印且官方条款写明不可商用；更长或更高清的生成需会员（Gold 660 灵感值/月起）。",url:"https://baipiaoji.com/en/tools/kling",verified:"2026-08 官方会员页核实 · 11-27 链接巡检"},
+ {cat:"create",catLabel:"AI 创作",title:"0 元视频组合：可灵 + Vidu + 智谱清影轮着用",provider:"快手 · 生数科技 · 智谱",desc:"把各家每日 / 注册免费额度叠起来用：可灵做每日主力，Vidu 注册送积分、物理模拟自然，智谱清影有免费文生 / 图生视频额度，一天稳定产出几条 5 秒级素材，全程 0 元。",value:300,valueLabel:"叠加额度 · 全程 ¥0",score:84,deadline:"2099-12-31",deadlineLabel:"长期 · 各家额度独立重置",region:"cn",regionLabel:"🇨🇳 大陆直连 · 分别注册",elig:"各平台手机号注册",hidden:"免费档成片普遍带水印，这是免费与付费的分界线；单家一天出不完一集短剧（约 12–15 个分镜），要靠多家叠加；额度政策变动快，以各平台当日页面为准。",url:"https://baipiaoji.com/plans/free-video-gen",verified:"2026-11-27 各平台免费额度核实"},
+ {cat:"bank",catLabel:"银行与支付",title:"招商银行信用卡新户首刷礼：满 36 元领拉杆箱 / 返现",provider:"招商银行 · 掌上生活 App",desc:"新户核卡后次两个自然月内，用支付宝 / 微信 / 云闪付完成 1 笔满 36 元交易，即可在掌上生活择一领：20 寸拉杆箱、双肩包、1000 积分或「首年笔笔返现」（每月最高 100 笔满 18 元快捷交易返现）等。",value:400,valueLabel:"首刷礼任选一 · 含首年返现档",score:87,deadline:"2099-12-31",deadlineLabel:"常驻活动 · 以掌上生活当期页为准",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆 · 全国发行",elig:"首次办招行信用卡的新户 · 每人限 1 次",hidden:"积分规则：人民币 20 元积 1 分，买房买车、医院学校、金融类等消费不累计积分；多数卡首年免年费、年刷 6 次免次年；理性办卡、按时还款，是否核发以银行审批为准。",url:"https://hunan.ifeng.com/c/8xbtYZslGxi",verified:"2026-10-29 招行权益清单复核"},
+ {cat:"bank",catLabel:"银行与支付",title:"ZA Bank 众安银行（香港）：迎新券包 HK$2,000 + 加息券",provider:"ZA Bank · 香港虚拟银行",desc:"推广期至 2027-01-13：用邀请码开户得面值 HK$2,000 券包（股票 / 基金 / 兑换 / 汇款券），14 天内存入达标再领 +19.9% p.a. 7 天定存加息券与 USD 30 美股兑换券。零最低存款、零月费，App 约 5 分钟开户。",value:1800,valueLabel:"券包面值 HK$2,000",score:70,deadline:"2027-01-13",deadlineLabel:"2027-01-13 截止",region:"hk shiming",regionLabel:"🇭🇰 香港 · 需到港并符合开户资格",elig:"未持有 ZA 任何产品的新客户",hidden:"券包不是现金：HK$780 基金券需认购 HK$500,000 并持有 39 天，HK$340 股票券需单笔美股满 USD 40,000；券收到后 30 天有效；邀请码开户时输入、事后不能补；大陆居民需到港办理并以银行审批为准。",url:"https://debitbaba.com/za-bank/",verified:"2026-11-19 起本轮迎新复核"},
+ {cat:"bank",catLabel:"银行与支付",title:"银行卡首绑立减组合：华夏最高 27 元 / 工行最高 25 元",provider:"华夏银行 · 工商银行 · 交通银行等",desc:"首次绑卡环节最容易拿：华夏信用卡首绑微信 / 支付宝 / 云闪付最高领 27 元立减金；工行信用卡在拼多多单笔最高立减 25 元；交行在淘宝 / 京东 / 抖音有满 100 减 6、满 2000 减 20 等档位。",value:52,valueLabel:"首绑合计最高约 ¥52",score:78,deadline:"2026-12-31",deadlineLabel:"多为 2026 年内活动 · 以各 App 页为准",region:"cn xinke",regionLabel:"🇨🇳 大陆 · 微信 / 支付宝 / 云闪付",elig:"对应银行信用卡首次绑卡用户",hidden:"立减多为随机或限量，先到先得；各平台档位不同、不可简单叠加；邮储、建行等地方分行活动仅限当地指定商户，跨地区用不了。",url:"http://finance.qingdaonews.com/content/2026-11/12/content_23766022.htm",verified:"2026-11-12 各行支付优惠汇总"},
+ {cat:"software",catLabel:"软件会员",title:"WPS 超级会员 3 年 + 联合会员年卡：到手约 ¥238",provider:"金山办公 · 京东 WPS 旗舰店",desc:"超级会员 3 年日常 288 元，活动期券后 268 元送联合会员 1 年（京东 PLUS / 喜马拉雅 / 优酷 / 网易云任选），付款后兑 30 元京东 E 卡，折合到手约 238 元拿 4 年会员权益。",value:500,valueLabel:"3 年超会 + 1 年联合会员 ¥238 起",score:86,deadline:"2099-12-31",deadlineLabel:"京东旗舰店限时 · 以商品页为准",region:"cn xinke",regionLabel:"🇨🇳 大陆 · 京东购买手机号直充",elig:"下单前先加入店铺会员",hidden:"低价需叠券与 E 卡返还，实际到手价随账号活动浮动；关键：2026 年起超级会员不含 AI 权益，要 AI 写作 / AI PPT 需另买 AI 会员或大会员，下单前在客户端确认档位。",url:"https://news.mydrivers.com/1/1161/1161374.htm",verified:"2026-11-02 京东旗舰店活动报道"},
+ {cat:"software",catLabel:"软件会员",title:"WPS 档位别买错：超级会员 ¥148/年 不含 AI，大会员 ¥298/年起",provider:"金山办公 · WPS Office",desc:"个人版免费够用；超级会员约 148 元/年（去广告、云空间、PDF 高级功能、模板）；AI 会员连续包月约 25 元/月（只含 AI）；大会员约 298 元/年起（超级 + AI 全含）。先想清要不要 AI 再选档。",value:200,valueLabel:"选对档每年省 ¥150",score:82,deadline:"2099-12-31",deadlineLabel:"常规定价 · 大促期更低",region:"cn",regionLabel:"🇨🇳 大陆 · wps.cn 与应用商店",elig:"个人用户 · 客户端内购买",hidden:"只从 wps.cn 或应用商店下载，别装破解版（常带木马且盗号）；企业协作需求看 WPS 365（199 元/人/年起），别用个人版顶替。",url:"https://yumebox.cc/apps/wps-office",verified:"2026-11 现行版本与定价核对"},
+ {cat:"software",catLabel:"软件会员",title:"扣子 Coze + Trae：免费搭智能体与 AI 编程",provider:"字节跳动 · 扣子 / Trae",desc:"扣子（coze.cn）搭建智能体免费，适合把重复流程自动化；Trae 免费档 Auto 模式可改小项目、学编程。两个都是大陆直连、手机号注册，与豆包 / 即梦同属字节生态可串着用。",value:240,valueLabel:"基础功能 0 元",score:81,deadline:"2099-12-31",deadlineLabel:"长期 · 免费档额度以账户页为准",region:"cn",regionLabel:"🇨🇳 大陆直连 · coze.cn",elig:"手机号注册",hidden:"扣子调用量按额度计，跑量大后会触顶收费；Trae 免费档额度偏一次性，重度编程需付费档；秘塔 AI 搜索（metaso.cn）也可作免费补充，搜索与追问免费无广告。",url:"https://www.ijjyy.com/free-ai-tools-2026/",verified:"2026-11 免费边界核对"},
+ {cat:"dev",catLabel:"开发者额度",title:"魔搭 ModelScope：每日约 2000 次免费调用开源模型",provider:"阿里达摩院 · 魔搭社区",desc:"Qwen、DeepSeek、GLM、Kimi 等开源模型在线推理每日约 2000 次、北京时间 0 点重置（热门模型单独限额，如 Qwen3-Coder 约 500 次/天）。适合拿开源模型做原型与对比测试。",value:600,valueLabel:"每日约 2000 次免费调用",score:91,deadline:"2099-12-31",deadlineLabel:"长期 · 每日 0 点重置",region:"cn shiming",regionLabel:"🇨🇳 大陆直连 · modelscope.cn",elig:"必须绑定已实名的阿里云账号",hidden:"热门模型单独限额且高峰排队；每日额度不累计；商用前看各模型自身的开源许可证，平台免费调用不等于模型可任意商用。",url:"https://aishenqi.net/free-tokens/",verified:"2026-11 免费额度汇总核实"},
+ {cat:"dev",catLabel:"开发者额度",title:"Token 羊毛清单：49 条在列免费额度索引",provider:"多平台汇总 · 持续更新",desc:"一张清单看完能领的免费大模型额度：每日签到型（如豆包电脑版每天领额度）、新人一次性型（火山方舟每模型 50 万等）、限时活动型分开标注，每条都标了官方核实日期，领之前先对着清单排顺序。",value:500,valueLabel:"49 条免费额度索引",score:85,deadline:"2099-12-31",deadlineLabel:"持续更新 · 以各官方页为准",region:"cn shiming",regionLabel:"🇨🇳 大陆平台为主 · 逐条核实",elig:"多为实名后领取",hidden:"一次性新人额度最容易被浪费：先看有效期、再看是否要绑后付费；硅基流动等平台免费模型需实名且至少充值 1 元才激活，零余额会返回 402。",url:"https://aishenqi.net/free-tokens/",verified:"2026-11-08 起逐条核实"}
+];
+var grid=document.getElementById('grid'), empty=document.getElementById('empty'), countText=document.getElementById('countText');
+var curCat='all';
+function daysLeft(d){ if(d>='2099') return '长期'; var now=new Date('2026-11-27T21:45:00+08:00'); var end=new Date(d+'T23:59:59+08:00'); var n=Math.ceil((end-now)/86400000); if(n<0) return '已过期'; if(n===0) return '今天截止'; return '剩 '+n+' 天'; }
+function render(){
+  var q=(document.getElementById('q').value||'').toLowerCase();
+  var reg=document.getElementById('region').value;
+  var sort=document.getElementById('sort').value;
+  var list=DEALS.filter(function(d){
+    if(curCat!=='all' && d.cat!==curCat) return false;
+    if(reg!=='all' && d.region.indexOf(reg)===-1) return false;
+    if(q && (d.title+d.provider+d.desc+d.catLabel).toLowerCase().indexOf(q)===-1) return false;
+    return true;
+  });
+  list.sort(function(a,b){ if(sort==='value') return b.value-a.value; if(sort==='score') return b.score-a.score; return a.deadline.localeCompare(b.deadline); });
+  grid.innerHTML=list.map(function(d){
+    var dl=daysLeft(d.deadline); var urgent=(dl.indexOf('剩')===0 && parseInt(dl.replace(/[^0-9]/g,''))<=4);
+    return '<article class="card">'
+    +'<div class="card-top"><span class="badge '+d.cat+'">'+d.catLabel+'</span><div class="score"><b class="mono">'+d.score+'</b><span>推荐分 / 100</span></div></div>'
+    +'<div><h4>'+d.title+'</h4><div class="provider">'+d.provider+'</div></div>'
+    +'<p class="desc">'+d.desc+'</p>'
+    +'<dl class="meta"><div><dt>💰 价值</dt><dd>'+d.valueLabel+'</dd></div><div><dt>⏰ 截止</dt><dd style="'+(urgent?'color:var(--red)':'')+'">'+d.deadlineLabel+' · '+dl+'</dd></div><div><dt>📍 地区</dt><dd>'+d.regionLabel+'</dd></div><div><dt>🎯 资格</dt><dd>'+d.elig+'</dd></div></dl>'
+    +'<div class="warn">⚠️ 隐藏条件：'+d.hidden+'</div>'
+    +'<div class="card-foot"><a class="btn" href="'+d.url+'" target="_blank" rel="noopener">去活动页 →</a><span class="verified">✓ '+d.verified+'</span></div>'
+    +'</article>';
+  }).join('');
+  empty.style.display=list.length?'none':'block';
+  countText.textContent='显示 '+list.length+' 条 · 已去重 · 已验大陆可用性 · 点按钮直达（微信内可打开）';
+  document.getElementById('statActive').textContent=DEALS.length;
+}
+document.getElementById('cats').addEventListener('click',function(e){ var b=e.target.closest('.cat'); if(!b) return; document.querySelectorAll('.cat').forEach(function(c){c.classList.remove('active')}); b.classList.add('active'); curCat=b.dataset.cat; render(); });
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('sort').addEventListener('change',render);
+document.getElementById('region').addEventListener('change',render);
+render();
+</script>
+</body>
+</html>
