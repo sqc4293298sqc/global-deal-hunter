@@ -75,7 +75,14 @@ select{height:44px;border-radius:999px;border:1px solid var(--line);background:v
 .card.hidden{display:none}
 .card-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
 .badge{font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
-.badge.ai{background:#DCFCE7}.badge.cloud{background:#E0E7FF}.badge.create{background:#FCE7F3}.badge.bank{background:#FEF3C7}.badge.software{background:#F3E8FF}.badge.dev{background:#DBEAFE}
+.badge.ai{background:#DCFCE7}.badge.cloud{background:#E0E7FF}.badge.create{background:#FCE7F3}.badge.bank{background:#FEF3C7}.badge.software{background:#F3E8FF}.badge.dev{background:#DBEAFE}.badge.freebie{background:#FFE4C7}.badge.domain{background:#CFFAFE}.badge.coupon{background:#FECDD3}.badge.frecloud{background:#BBF7D0}.badge.key{background:#FDE68A}
+.newcats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.newcats{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.newcats{grid-template-columns:1fr}}
+.newtile{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:left;cursor:pointer;font:inherit;color:inherit;width:100%}
+.newtile b{font-size:16px;display:block}
+.newtile p{margin:6px 0 10px;font-size:13px;color:var(--muted);line-height:1.55}
+.newtile span{font-size:12px;font-weight:700;color:var(--accent)}
 @media(prefers-color-scheme:dark){.badge{color:#EAF0EA}}
 .score{text-align:right}
 .score b{font-size:18px}
@@ -123,7 +130,7 @@ footer a{text-decoration:underline}
     </div>
     <div class="live">
       <span class="pill"><span class="dot"></span> 大陆版快照 · 已按国内可用重核</span>
-      <span class="pill mono">快照 2026-11-27 21:45 CST</span>
+      <span class="pill mono">快照 2026-11-27 22:11 CST</span>
       <span class="pill">已下架：美国限定 / 大陆打不开的 15 条</span>
     </div>
   </div>
@@ -136,14 +143,14 @@ footer a{text-decoration:underline}
       <div>
         <div class="kicker">China Mainland Edition · Direct Access</div>
         <h2>这一版只收<span>中国大陆能打开、</span><br>大陆身份能办的优惠。</h2>
-        <p class="hero-desc">上一版的 Chase 开户奖、Google 学生包、Binance、Revolut 等在大陆要么打不开、要么没有美国身份办不了，已全部下架（清单在页面底部）。本版六类全换成国内的：国产 AI 与免费 API、阿里云 / 腾讯云 / 华为云、即梦与可灵、国内银行与到港可开的香港银行、WPS 等软件会员、开发者免费额度。每条链接都是大陆可直连的站点，微信里点开就能用。</p>
-        <div class="notice">⚠️ 本页是 <b>2026-11-27 21:45</b> 的静态快照。云服务器价格多为新客首单价，下单前以官网活动页实时价为准；大陆节点建站需 ICP 备案；信用卡请按还款能力理性办理。如需把本页同步一份到 github.io 镜像，在 Muse 里完成 GitHub 应用安装后即可发布。</div>
+        <p class="hero-desc">上一版的 Chase 开户奖、Google 学生包、Binance、Revolut 等在大陆要么打不开、要么没有美国身份办不了，已全部下架（清单在页面底部）。原有六类全是国内的：国产 AI 与免费 API、阿里云 / 腾讯云 / 华为云、即梦与可灵、国内银行与到港可开的香港银行、WPS 等软件会员、开发者免费额度。<b>本次新增四类：🎁 免费白嫖（0 元试用 / 免费小样 / 免费领实物）、🌐 免费域名（eu.org / is-a.dev / 免费二级域名）、🎟️ 优惠券·话费·活动（运营商签到领话费流量、电商领券中心）、☁️ 免费云服务器（阿里云 / 腾讯云 / 华为云官方免费试用，0 元先用几个月），另补 ⭐ 重点项目 5 条（汇丰香港、GitHub 学生包、豆包学生优惠、Oracle 永久免费、币安迎新——资格限制都写在卡片里）。</b>主体链接都是大陆可直连的站点，微信里点开就能用；重点项目里需到港、需学生认证或只限合资格地区的，会单独标清，不符合资格就不要硬办。</p>
+        <div class="notice">⚠️ 本页是 <b>2026-11-27 22:07</b> 的静态快照，本站已上线：<a href="https://sqc4293298sqc.github.io/global-deal-hunter/" target="_blank" rel="noopener"><b>sqc4293298sqc.github.io/global-deal-hunter</b></a>。云服务器价格多为新客首单价，下单前以官网活动页实时价为准；大陆节点建站需 ICP 备案；信用卡请按还款能力理性办理；免费试用中签率、话费券库存每天都在变，以 App 内实时页面为准，凡是要你先付费代领、填银行卡验证码的「内部通道」都是诈骗。</div>
       </div>
       <div class="stats">
-        <div class="stat"><b class="mono" id="statActive">18</b><span>当前有效情报 · 全部大陆可用</span></div>
+        <div class="stat"><b class="mono" id="statActive">39</b><span>当前有效情报 · 新增 21 条 · 重点项目资格见卡片</span></div>
         <div class="stat"><b class="mono">7000万+</b><span>最大一笔免费额 · 阿里云百炼 Token</span></div>
-        <div class="stat"><b class="mono" style="color:var(--red)">3 天</b><span>最近截止 · 百炼新客半价 11/30</span></div>
-        <div class="stat"><b class="mono">¥36 起</b><span>云服务器最低年价 · 华为云 Flexus</span></div>
+        <div class="stat"><b class="mono" style="color:var(--red)">3 天</b><span>最近截止 · 百炼半价 / 移动话费活动 11/30</span></div>
+        <div class="stat"><b class="mono">¥0 起</b><span>新增 · 免费云服务器 / 免费域名 / 话费券</span></div>
       </div>
     </div>
   </section>
@@ -151,7 +158,7 @@ footer a{text-decoration:underline}
   <!-- CONTROLS -->
   <div class="controls" id="deals">
     <div class="search-row">
-      <label class="search">🔍 <input id="q" type="search" placeholder="搜 阿里云、百炼、即梦、WPS、招行、秒杀…" aria-label="搜索优惠"></label>
+      <label class="search">🔍 <input id="q" type="search" placeholder="搜 阿里云、免费域名、话费、优惠券、京东试用、U先、移动签到…" aria-label="搜索优惠"></label>
       <select id="sort" aria-label="排序">
         <option value="value">按价值优先 ↓</option>
         <option value="deadline">按截止日最近 ↓</option>
@@ -166,13 +173,18 @@ footer a{text-decoration:underline}
       </select>
     </div>
     <div class="cats" id="cats">
-      <button class="cat active" data-cat="all">全部 <small>18</small></button>
+      <button class="cat active" data-cat="all">全部 <small>39</small></button>
       <button class="cat" data-cat="ai">🤖 国产 AI <small>4</small></button>
       <button class="cat" data-cat="cloud">🖥️ 云服务器 <small>3</small></button>
       <button class="cat" data-cat="create">🎬 AI 创作 <small>3</small></button>
       <button class="cat" data-cat="bank">🏦 银行与支付 <small>3</small></button>
       <button class="cat" data-cat="software">🧩 软件会员 <small>3</small></button>
       <button class="cat" data-cat="dev">⚡ 开发者额度 <small>2</small></button>
+      <button class="cat" data-cat="freebie">🎁 免费白嫖 <small>4</small></button>
+      <button class="cat" data-cat="domain">🌐 免费域名 <small>4</small></button>
+      <button class="cat" data-cat="coupon">🎟️ 券·话费·活动 <small>4</small></button>
+      <button class="cat" data-cat="frecloud">☁️ 免费云服务器 <small>4</small></button>
+      <button class="cat" data-cat="key">⭐ 重点项目 <small>5</small></button>
     </div>
   </div>
 
@@ -205,9 +217,24 @@ footer a{text-decoration:underline}
     </article>
   </div>
 
+  <!-- NEW CATEGORIES -->
+  <div class="section-head">
+    <div><h3>✨ 新增板块 · 你要的这几类都在这</h3><p>点任意一块直接筛到对应分类 · 都是 0 元或小钱能办的日常羊毛</p></div>
+    <span class="mono" style="font-size:12px;color:var(--muted)">NEW · 2026-11-27</span>
+  </div>
+  <div class="newcats">
+    <button class="newtile" data-goto="freebie"><b>🎁 免费白嫖 · 领实物</b><p>京东试用 0 元申领、天猫 U 先大牌小样、品牌小程序免费小样、京东超市试用日——中签 / 领到就是实物到家，不花钱先试。</p><span>看 4 条免费领 →</span></button>
+    <button class="newtile" data-goto="domain"><b>🌐 免费域名 · 0 元建站名</b><p>eu.org 公益域名、is-a.dev 开发者域名、DuckDNS 免费动态域名，再加云厂商新客首年低价域名，个人博客 / 小站先把名字占上。</p><span>看 4 条域名 →</span></button>
+    <button class="newtile" data-goto="coupon"><b>📱 话费流量 · 签到就领</b><p>中国移动 11 月话费合集：7 天打卡领话费红包、三日签抽话费券、和包充值随机立减，再加联通 / 电信与云闪付的常驻充值优惠。</p><span>看话费活动 →</span></button>
+    <button class="newtile" data-goto="coupon"><b>🎟️ 优惠券 · 下单前先领</b><p>京东领券中心、淘宝 / 拼多多 / 抖音领券入口、京豆签到、外卖与超市券——买之前先过一遍领券中心，常见每单省 5–50 元。</p><span>看领券入口 →</span></button>
+    <button class="newtile" data-goto="frecloud"><b>☁️ 免费云服务器 · 0 元先用</b><p>阿里云个人新客最长 3 个月 / 学生最长 1 年、腾讯云多渠道叠加领 1 个月、华为云 Flexus 免费体验——练手、建小站、学 Linux 先别急着买，先领免费的。</p><span>看 4 条免费云 →</span></button>
+    <button class="newtile" data-goto="cloud"><b>💰 便宜云服务器 · 36 元/年起</b><p>免费期不够用再看付费低价款：华为云 36 元/年、腾讯云 38 元秒杀、阿里云 99 元续费同价，都在「云服务器」分类里。</p><span>看低价云 →</span></button>
+    <button class="newtile" data-goto="key"><b>⭐ 重点项目 · 之前缺的 5 条</b><p>汇丰香港 HSBC One 现金奖赏约 ¥270、GitHub 学生包 83 项权益、豆包学生认证 2.5 倍额度 + 专业版 ¥38/月、Oracle 永久免费云、币安最高 100 USDT 代币券（约 ¥710，仅限合资格地区）——资格门槛每条都写清了。</p><span>看 5 条重点项目 →</span></button>
+  </div>
+
   <!-- GRID -->
   <div class="section-head">
-    <div><h3>全部情报库 · 中国大陆版</h3><p id="countText">显示 18 条 · 已去重 · 已验大陆可用性 · 点按钮直达（微信内可打开）</p></div>
+    <div><h3>全部情报库 · 中国大陆版</h3><p id="countText">显示 39 条 · 已去重 · 已验大陆可用性 · 点按钮直达（微信内可打开）</p></div>
   </div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty">没有符合条件的优惠。试试清空搜索或切换分类。</div>
@@ -236,22 +263,22 @@ footer a{text-decoration:underline}
     </article>
     <article class="card">
       <div class="card-top"><span class="badge ai">已下架 · 地区不适用</span><span class="verified mono">REMOVED 2026-11-27</span></div>
-      <h4>Google AI Pro 学生包 / ChatGPT 军人免费 / Oracle·GCP·AWS 免费层</h4><div class="provider">海外 AI 与海外云 · 上一版内容</div>
-      <p class="desc">相关服务在大陆无法直连或需海外学生 / 军人身份验证，已替换为百炼、火山方舟、DeepSeek 等国产 AI 与阿里云 / 腾讯云 / 华为云国内节点。</p>
-      <div class="card-foot"><span class="verified">替换为：国产 AI 类 / 云服务器类</span></div>
+      <h4>Google AI Pro 学生包 / ChatGPT 军人免费 / GCP·AWS 免费层</h4><div class="provider">海外 AI 与海外云 · 上一版内容</div>
+      <p class="desc">这几项在大陆无法直连或需海外学生 / 军人身份验证，仍保持下架。其中 GitHub Student Pack 与 Oracle Always Free 已按真实资格单独补回「⭐ 重点项目」（学生认证 / 需合资格银行卡），能不能办以卡片里的资格为准。</p>
+      <div class="card-foot"><span class="verified">部分补回：重点项目类 · 其余仍下架</span></div>
     </article>
     <article class="card">
       <div class="card-top"><span class="badge ai">已下架 · 合规原因</span><span class="verified mono">REMOVED 2026-11-27</span></div>
-      <h4>Binance / Bybit / Coinbase 奖励与 Bybit Card / RedotPay U 卡</h4><div class="provider">Crypto 与 U 卡 · 上一版内容</div>
-      <p class="desc">虚拟货币交易在大陆不受支持、相关平台大陆不可用，U 卡亦不对大陆发行，已整类移除，不再提供此类入口。</p>
-      <div class="card-foot"><span class="verified">替换为：AI 创作类 / 开发者额度类</span></div>
+      <h4>Bybit / Coinbase 奖励与 Bybit Card / RedotPay U 卡</h4><div class="provider">Crypto 与 U 卡 · 上一版内容</div>
+      <p class="desc">这几项仍保持下架、不提供入口，也不写任何 U 卡返现。币安迎新已按官方公告单独补回「⭐ 重点项目」，并明确标注：仅限币安公告里的合资格国家 / 地区用户，官方未支持中国大陆居民参与，不要据此认为大陆可用。</p>
+      <div class="card-foot"><span class="verified">币安一条补回重点项目（限合资格地区）· 其余仍下架</span></div>
     </article>
   </div>
 
   <footer>
-    <p><b>数据说明：</b>本快照于 2026-11-27 汇总自阿里云开发者社区、腾讯云开发者社区、华为云官方活动页与社区、火山引擎定价复核、京东 WPS 旗舰店活动报道、招商银行信用卡权益复核及香港 ZA Bank 迎新复核等当日可查来源，价值为按官方标价的人民币估算，不构成收益承诺。云服务器秒杀与首单价库存变化快，申请前请再点开链接确认一次。</p>
-    <p><b>风险提示：</b>大陆节点云服务器用于建站需完成 ICP 备案；免费 Token 只抵扣在线推理，知识库、插件、缓存存储等可能单独计费，务必开安心体验 / 预算提醒防自动转付费；信用卡奖励需按活动达标且按时还款；ZA Bank 为香港银行，需到港并符合其开户资格，券包多数有大额交易门槛，先看隐藏条件再决定。</p>
-    <p class="mono">羊毛情报中心 · 中国大陆版 v2.0 · Snapshot 2026-11-27 21:45 CST (Asia/Shanghai) · 6 Categories · All links China-mainland accessible</p>
+    <p><b>数据说明：</b>本快照于 2026-11-27 汇总自阿里云开发者社区、腾讯云开发者社区、华为云官方活动页与社区、火山引擎定价复核、京东 WPS 旗舰店活动报道、招商银行信用卡权益复核、香港 ZA Bank 迎新复核，以及京东试用 / 五平台领券入口汇总（2026-11-23 核对）、eu.org 与 is-a.dev 申请规则、中国移动 11 月话费流量汇总、三大云免费试用横评、汇丰香港 HSBC One 官方条款（2026-11-01 版）、GitHub Student Pack 权益清单（2026-11-04 核对）、豆包学生优惠报道（上海证券报·中国证券网 2026-08-13）、Oracle Always Free 官方文档指南与币安官方公告等可查来源，外币金额按约值折合人民币，不构成收益承诺。秒杀、试用名额与话费券库存变化快，申请前请再点开链接确认一次。</p>
+    <p><b>风险提示：</b>大陆节点云服务器用于建站需完成 ICP 备案；免费云服务器到期会停机释放，数据提前备份，升配 / 超流量可能产生账单，务必开费用预警且不要把账号访问密钥交给任何第三方；免费 Token 只抵扣在线推理，知识库、插件、缓存存储等可能单独计费；信用卡奖励需按活动达标且按时还款；ZA Bank 与汇丰香港均为香港银行，需到港并符合开户资格；币安活动仅限其公告的合资格地区，官方未支持大陆居民参与；免费试用与话费活动只认官方 App 入口，要先付费代领或填银行卡验证码的都是诈骗。本站线上地址：<a href="https://sqc4293298sqc.github.io/global-deal-hunter/" target="_blank" rel="noopener">sqc4293298sqc.github.io/global-deal-hunter</a></p>
+    <p class="mono">羊毛情报中心 · 中国大陆版 v2.2 · Snapshot 2026-11-27 22:11 CST (Asia/Shanghai) · 11 Categories · 39 Deals</p>
   </footer>
 </div>
 
@@ -274,7 +301,28 @@ var DEALS=[
  {cat:"software",catLabel:"软件会员",title:"WPS 档位别买错：超级会员 ¥148/年 不含 AI，大会员 ¥298/年起",provider:"金山办公 · WPS Office",desc:"个人版免费够用；超级会员约 148 元/年（去广告、云空间、PDF 高级功能、模板）；AI 会员连续包月约 25 元/月（只含 AI）；大会员约 298 元/年起（超级 + AI 全含）。先想清要不要 AI 再选档。",value:200,valueLabel:"选对档每年省 ¥150",score:82,deadline:"2099-12-31",deadlineLabel:"常规定价 · 大促期更低",region:"cn",regionLabel:"🇨🇳 大陆 · wps.cn 与应用商店",elig:"个人用户 · 客户端内购买",hidden:"只从 wps.cn 或应用商店下载，别装破解版（常带木马且盗号）；企业协作需求看 WPS 365（199 元/人/年起），别用个人版顶替。",url:"https://yumebox.cc/apps/wps-office",verified:"2026-11 现行版本与定价核对"},
  {cat:"software",catLabel:"软件会员",title:"扣子 Coze + Trae：免费搭智能体与 AI 编程",provider:"字节跳动 · 扣子 / Trae",desc:"扣子（coze.cn）搭建智能体免费，适合把重复流程自动化；Trae 免费档 Auto 模式可改小项目、学编程。两个都是大陆直连、手机号注册，与豆包 / 即梦同属字节生态可串着用。",value:240,valueLabel:"基础功能 0 元",score:81,deadline:"2099-12-31",deadlineLabel:"长期 · 免费档额度以账户页为准",region:"cn",regionLabel:"🇨🇳 大陆直连 · coze.cn",elig:"手机号注册",hidden:"扣子调用量按额度计，跑量大后会触顶收费；Trae 免费档额度偏一次性，重度编程需付费档；秘塔 AI 搜索（metaso.cn）也可作免费补充，搜索与追问免费无广告。",url:"https://www.ijjyy.com/free-ai-tools-2026/",verified:"2026-11 免费边界核对"},
  {cat:"dev",catLabel:"开发者额度",title:"魔搭 ModelScope：每日约 2000 次免费调用开源模型",provider:"阿里达摩院 · 魔搭社区",desc:"Qwen、DeepSeek、GLM、Kimi 等开源模型在线推理每日约 2000 次、北京时间 0 点重置（热门模型单独限额，如 Qwen3-Coder 约 500 次/天）。适合拿开源模型做原型与对比测试。",value:600,valueLabel:"每日约 2000 次免费调用",score:91,deadline:"2099-12-31",deadlineLabel:"长期 · 每日 0 点重置",region:"cn shiming",regionLabel:"🇨🇳 大陆直连 · modelscope.cn",elig:"必须绑定已实名的阿里云账号",hidden:"热门模型单独限额且高峰排队；每日额度不累计；商用前看各模型自身的开源许可证，平台免费调用不等于模型可任意商用。",url:"https://aishenqi.net/free-tokens/",verified:"2026-11 免费额度汇总核实"},
- {cat:"dev",catLabel:"开发者额度",title:"Token 羊毛清单：49 条在列免费额度索引",provider:"多平台汇总 · 持续更新",desc:"一张清单看完能领的免费大模型额度：每日签到型（如豆包电脑版每天领额度）、新人一次性型（火山方舟每模型 50 万等）、限时活动型分开标注，每条都标了官方核实日期，领之前先对着清单排顺序。",value:500,valueLabel:"49 条免费额度索引",score:85,deadline:"2099-12-31",deadlineLabel:"持续更新 · 以各官方页为准",region:"cn shiming",regionLabel:"🇨🇳 大陆平台为主 · 逐条核实",elig:"多为实名后领取",hidden:"一次性新人额度最容易被浪费：先看有效期、再看是否要绑后付费；硅基流动等平台免费模型需实名且至少充值 1 元才激活，零余额会返回 402。",url:"https://aishenqi.net/free-tokens/",verified:"2026-11-08 起逐条核实"}
+ {cat:"dev",catLabel:"开发者额度",title:"Token 羊毛清单：49 条在列免费额度索引",provider:"多平台汇总 · 持续更新",desc:"一张清单看完能领的免费大模型额度：每日签到型（如豆包电脑版每天领额度）、新人一次性型（火山方舟每模型 50 万等）、限时活动型分开标注，每条都标了官方核实日期，领之前先对着清单排顺序。",value:500,valueLabel:"49 条免费额度索引",score:85,deadline:"2099-12-31",deadlineLabel:"持续更新 · 以各官方页为准",region:"cn shiming",regionLabel:"🇨🇳 大陆平台为主 · 逐条核实",elig:"多为实名后领取",hidden:"一次性新人额度最容易被浪费：先看有效期、再看是否要绑后付费；硅基流动等平台免费模型需实名且至少充值 1 元才激活，零余额会返回 402。",url:"https://aishenqi.net/free-tokens/",verified:"2026-11-08 起逐条核实"},
+ {cat:"freebie",catLabel:"免费白嫖",title:"京东试用：0 元申请试用实物，中签包邮到家",provider:"京东 · 试用中心",desc:"京东 App 搜「京东试用」或从「我的 → 试用」进，每天申请新上的试用商品，涵盖日用品、零食、美妆小样、小家电。中签后 0 元或付押金试用，写试用报告后商品留下。",value:200,valueLabel:"0 元试用实物",score:88,deadline:"2099-12-31",deadlineLabel:"长期 · 每天上新申请",region:"cn",regionLabel:"🇨🇳 大陆直连 · 京东 App",elig:"京东账号 · 完善收货资料",hidden:"中签率不高，别指望天天中；分免费试用与付邮试用，付邮 9.9–19.9 元的先算比直接买贵不贵；中签后要按时交 3 图 + 150 字报告，不交会影响后续资格，部分需押金、报告合格才退。",url:"https://compare.fenxianglife.com/news/2026-quanwang-shengqian-gonglue.html",verified:"2026-11-23 试用入口与规则核对"},
+ {cat:"freebie",catLabel:"免费白嫖",title:"天猫 U 先 + 淘宝免费小样：大牌小样 0–9.9 元试",provider:"天猫 · U先试用",desc:"淘宝 / 天猫 App 搜「U先试用」，大牌美妆、日用小样常有 0 元、1 元、9.9 元包邮试用装，适合先试色号 / 肤感再买正装。配合淘宝签到红包有时能做到 0 元下单。",value:120,valueLabel:"大牌小样 0 元起",score:85,deadline:"2099-12-31",deadlineLabel:"长期 · 每日限量上新",region:"cn xinke",regionLabel:"🇨🇳 大陆直连 · 淘宝 / 天猫 App",elig:"淘宝账号 · 多为新客或会员优先",hidden:"热门小样秒空，要蹲上新时间；看清是试用装容量不是正装；部分要店铺会员或 88VIP 优先，别为了小样冲动开会员。",url:"https://compare.fenxianglife.com/news/2026-quanwang-shengqian-gonglue.html",verified:"2026-11-23 五平台优惠入口汇总核对"},
+ {cat:"freebie",catLabel:"免费白嫖",title:"京东超市试用日 + 品牌小程序免费小样合集",provider:"京东超市 · 各品牌官方小程序",desc:"京东超市婴童洗护等品类有固定试用日、以免费和低价形式发试用品；美妆品牌官方微信小程序也常有免费申领小样活动，进小程序搜「小样 / 试用」按提示申领，多数包邮或到店自取。",value:100,valueLabel:"免费小样 / 试用品",score:80,deadline:"2099-12-31",deadlineLabel:"不定期 · 以各品牌当期活动为准",region:"cn",regionLabel:"🇨🇳 大陆 · 微信小程序 / 京东 App",elig:"手机号注册 · 部分需到店自取",hidden:"只认品牌官方小程序，第三方「免费领大牌」多是引流或要你付邮费；到店自取的先看门店距离；申领常要填肤质问卷，信息按需填、别填银行卡信息。",url:"https://compare.fenxianglife.com/news/2026-quanwang-shengqian-gonglue.html",verified:"2026-11-23 入口汇总核对"},
+ {cat:"freebie",catLabel:"免费白嫖",title:"0 元领日用品路线：签到兑实物 + 平台新人礼包",provider:"京东 · 淘宝 · 拼多多 · 抖音",desc:"把各平台每日签到攒的京豆 / 红包 / 金币攒起来兑小额实物：京豆 100 抵 1 元、淘宝签到红包、拼多多与抖音新人礼包区常有纸巾、数据线等 0–1 元小件，适合顺手领刚需小物。",value:80,valueLabel:"签到兑实物 · 0–1 元小件",score:78,deadline:"2099-12-31",deadlineLabel:"长期 · 每日签到积累",region:"cn xinke",regionLabel:"🇨🇳 大陆直连 · 各电商 App",elig:"各平台账号 · 新人礼包限新客",hidden:"耗时换小钱，按自己时间值不值算；金币 / 京豆都有有效期会过期；新人礼包同一设备 / 手机号只算一次，别多开账号，容易被风控清零。",url:"https://compare.fenxianglife.com/news/2026-quanwang-shengqian-gonglue.html",verified:"2026-11-23 签到与领券入口核对"},
+ {cat:"domain",catLabel:"免费域名",title:"eu.org：老牌公益免费域名，审核制慢慢等",provider:"EU.org · 1996 年起运营",desc:"为个人和非营利组织提供的公益免费域名，可申请 xxx.eu.org 等形式、数量不限，申请前要先在 DNSPod 等解析商配好 NS 再提交。适合不着急、想长期持有一个免费名字的个人站。",value:150,valueLabel:"免费域名 · 不限量申请",score:82,deadline:"2099-12-31",deadlineLabel:"长期 · 审核无固定时限",region:"cn",regionLabel:"🌐 官网申请 · 解析可用 DNSPod",elig:"邮箱注册 · 需先准备 NS 解析",hidden:"审核很慢：社区反馈从几小时到数月甚至更久，2025 年起有人反馈长期未过，急用别等它；官网不提供 DNS，要自己配 NS；注册邮箱别用易进垃圾箱的，验证邮件收不到就白申。",url:"https://www.cnblogs.com/eslzzyl/p/17765702.html",verified:"2026-11 申请流程与审核现状核对"},
+ {cat:"domain",catLabel:"免费域名",title:"is-a.dev：开发者免费域名，GitHub 提 PR 就领",provider:"is-a.dev · 开源社区项目",desc:"开发者专属免费二级域名 yourname.is-a.dev：先把个人站搭好，再 Fork 官方 register 仓库、在 domains 文件夹加一个以你名字命名的 JSON、提 PR，审核合并后几分钟生效，可绑 GitHub Pages / Vercel。",value:150,valueLabel:"yourname.is-a.dev 免费",score:90,deadline:"2099-12-31",deadlineLabel:"长期免费 · PR 审核制",region:"cn",regionLabel:"🌐 GitHub 申请 · 大陆可访问 GitHub 时办理",elig:"GitHub 账号 · 需有已上线的个人站",hidden:"只给开发者个人站 / 非商业项目，空白站会被拒；官方明确不要用 AI 生成 PR 内容、不要改 PR 模板，否则容易被关；JSON 是公开的，别把真实邮箱写进去防骚扰。",url:"https://dev.to/dthiwanka/get-your-free-is-adev-subdomain-step-by-step-guide-for-developers-27o7",verified:"2026-11 官方 Quick Start 规则核对"},
+ {cat:"domain",catLabel:"免费域名",title:"免费二级域名组合：平台送的域名先用起来",provider:"GitHub Pages · Cloudflare Pages 等",desc:"没必要一上来买域名：GitHub Pages 送 xxx.github.io、Cloudflare Pages 送 xxx.pages.dev，都是免费、带 HTTPS、能立刻上线的正式地址，先把站跑起来，以后买了域名再绑自定义域名迁过去。",value:120,valueLabel:"免费建站域名 + HTTPS",score:86,deadline:"2099-12-31",deadlineLabel:"长期 · 随免费托管一起开通",region:"cn",regionLabel:"🌐 平台域名 · 托管在对应平台",elig:"对应平台账号",hidden:"平台域名跟着平台走，换平台地址就变；部分平台在大陆访问速度不稳定，面向大陆读者的重要站点建议最终还是绑自己的域名 + 国内托管。",url:"https://dev.to/dthiwanka/get-your-free-is-adev-subdomain-step-by-step-guide-for-developers-27o7",verified:"2026-11 免费子域名方案核对"},
+ {cat:"domain",catLabel:"免费域名",title:"云厂商新客域名：首年低价把正经域名拿下",provider:"阿里云万网 · 腾讯云 DNSPod",desc:"免费域名练手够用，正式做站建议趁新客活动拿正经后缀：阿里云 / 腾讯云新客专享里 .cn、.top 等后缀首年常有低价档，下单前在两家域名专区比一比首年价和续费价，选续费不贵的那个。",value:100,valueLabel:"新客首年低价域名",score:84,deadline:"2026-12-31",deadlineLabel:"新客活动 · 以域名专区实时价为准",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 阿里云 / 腾讯云",elig:"实名认证 · 域名需完成实名模板",hidden:"重点看续费价：首年便宜、第二年恢复原价是常态；域名实名与服务器备案信息要一致；大陆服务器建站仍需 ICP 备案，买了域名不等于能直接上线。",url:"https://www.cnblogs.com/eslzzyl/p/17765702.html",verified:"2026-11 免费与低价域名路径核对"},
+ {cat:"coupon",catLabel:"券·话费·活动",title:"中国移动 11 月话费合集：7 天打卡领 5 元 + 三日签抽 100 元",provider:"中国移动 App · 和包 App",desc:"移动用户本月最全的一套：中国移动 App「金秋七日礼」首日领 1–2 元、连打 7 天最高 5 元话费红包；「幸运三日签」首日 2GB 流量券、三日有机会领 5 / 66 元话费券并抽 100 元；和包充 20 元话费随机立减 0.01–20 元。多数活动 11/30 截止。",value:100,valueLabel:"话费红包 + 流量券 + 充值立减",score:92,deadline:"2026-11-30",deadlineLabel:"多数至 2026-11-30 · 先到先得",region:"cn",regionLabel:"🇨🇳 中国移动 App / 和包 / 支付宝搜中国移动",elig:"中国移动手机号用户",hidden:"券多为日包 / 兑换券，看清有效期（有的 3 天内要用）；和包立减总量与每日限量都有上限；只认官方 App 与官方小程序入口，短信短链要填银行卡 / 验证码的一律是诈骗。",url:"https://www.smzdm.com/p/185183460/",verified:"2026-11 移动 11 月话费流量汇总核对"},
+ {cat:"coupon",catLabel:"券·话费·活动",title:"移动签到攒话费：心愿金兑 0.5–2 元券 + 双 V 每月 1GB",provider:"中国移动 · 支付宝双 V 会员",desc:"日常慢攒型：中国移动 App / 微信入口每日签到领随机话费流量、攒心愿金兑 0.5 / 1 / 1.5 / 2 元话费券（每日 8 点补库存）；支付宝搜「中国移动」签到实测有 0.5 元券；移动 × 支付宝双 V 会员每月可领 1GB 通用流量。",value:60,valueLabel:"每月约几元话费 + 1GB 流量",score:83,deadline:"2099-12-31",deadlineLabel:"长期 · 每日签到 / 每月领取",region:"cn",regionLabel:"🇨🇳 中国移动 App / 支付宝",elig:"中国移动用户",hidden:"金额小、靠坚持，漏签就断档；话费券常有满额门槛与短有效期，领了尽快充；双 V 等联合会员先看是否要开通付费会员才划算。",url:"https://www.94ha.com/44053.html",verified:"2026-11 移动话费活动合集核对"},
+ {cat:"coupon",catLabel:"券·话费·活动",title:"电商领券中心合集：下单前先领，每单省 5–50 元",provider:"京东 · 淘宝 · 拼多多 · 抖音 · 唯品会",desc:"一张表找齐五大平台领券入口：京东领券中心领平台券 / 品类券、京豆签到 100 抵 1 元、京东秒杀整点场；淘宝 / 拼多多 / 抖音 / 唯品会各自的领券与签到入口也都列清，买日用品、囤货前先过一遍。",value:150,valueLabel:"每单常见省 ¥5–50",score:89,deadline:"2099-12-31",deadlineLabel:"长期 · 券每日更新",region:"cn",regionLabel:"🇨🇳 大陆直连 · 各电商 App",elig:"各平台账号",hidden:"券有品类与门槛限制，凑满减别为了用券买不需要的东西；平台改版后入口会挪位置，找不到就在 App 首页搜入口名；秒杀先加购、整点抢。",url:"https://compare.fenxianglife.com/news/2026-quanwang-shengqian-gonglue.html",verified:"2026-11-23 五平台优惠入口核对"},
+ {cat:"coupon",catLabel:"券·话费·活动",title:"话费充值省钱组合：周三充值日 + 银行 / 云闪付立减",provider:"中国移动 · 和包 · 云闪付 · 各银行 App",desc:"充话费别原价直充：移动「周三充值日」每周三 8 点抢 88 折券 / 12–13 元立减券；和包「话费狂欢季」有满 20 可用的 2 元 / 5 元券、钱包焕新礼 1–5 元立减券；再叠银行 App 与云闪付的充值日立减，充 100 常能省几元到十几元。",value:80,valueLabel:"充 ¥100 省几元–十几元",score:81,deadline:"2026-11-30",deadlineLabel:"移动周三日等至 11/30 · 银行活动以 App 为准",region:"cn",regionLabel:"🇨🇳 大陆 · 运营商 / 银行 App",elig:"对应运营商与银行用户",hidden:"立减券发放后常 3 日内有效，别囤过期；折扣券数量有限、开抢时间卡点进；慢充到账慢，急用话费时别选慢充档。",url:"https://www.94ha.com/44053.html",verified:"2026-11 话费充值优惠合集核对"},
+ {cat:"frecloud",catLabel:"免费云服务器",title:"阿里云免费 ECS：个人新客最长 3 个月 / 学生最长 1 年",provider:"阿里云 · 免费试用中心 / 高校计划",desc:"个人产品新用户在免费试用中心领 ECS：300 元试用额度内选 2 核 2G 等配置、最长约 3 个月，每月含内地与境外流量额度；在校学生完成学信网学生认证领 300 元无门槛券，可 0 元拿 2 核 2G / 1M / 40G 的 ECS 最长 1 年。",value:300,valueLabel:"0 元 · 个人 3 个月 / 学生 1 年",score:95,deadline:"2099-12-31",deadlineLabel:"长期开放 · 产品新用户限领一次",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 阿里云国内节点",elig:"实名 + ECS 产品新用户；学生另需学信网认证",hidden:"同一证件 / 手机号 / 支付账号只算一个用户，个人版与企业版互斥；额度只覆盖实例与系统盘，升带宽、扩盘、超流量会产生账单，先开费用预警；到期不续费实例会停机并释放，数据提前备份；只放行必要端口，数据库端口别全网开放。",url:"https://developer.aliyun.com/article/1765213",verified:"2026-11 阿里云免费领取教程核对"},
+ {cat:"frecloud",catLabel:"免费云服务器",title:"腾讯云免费体验馆：CVM + 轻量多渠道叠加领 1 个月",provider:"腾讯云 · 免费体验馆",desc:"腾讯云免费试用是直接发实例：个人可领标准型 2 核 2G / 3M 试用 1 个月、轻量 2 核 2G / 3M 试用 1 个月，蜂驰型 2 核 4G 试用 7 天；蜂驰专场与体验馆资格相互独立、可分别领，体验馆共 60+ 款产品可试，试完仍可享新客首单价。",value:300,valueLabel:"0 元 · 最长 1 个月多台叠加",score:94,deadline:"2099-12-31",deadlineLabel:"长期开放 · 每日限量先到先得",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 腾讯云国内节点",elig:"实名 + 对应产品新用户",hidden:"已买过 / 试过同产品的账号不能再领，同实名下其他账号用过也算；会员专享档要会员资格且每日限量；试用机备案有包月时长要求，正式建站先看备案须知；到期续费最低 3.5 折，不续会回收。",url:"https://cloud.tencent.com/developer/article/2659144",verified:"2026-11 三大云免费试用横评核对"},
+ {cat:"frecloud",catLabel:"免费云服务器",title:"华为云免费体验：Flexus / ECS 免费试用专区领机",provider:"华为云 · 免费试用专区",desc:"华为云正规免费路径在官网「免费试用」专区：活动赠机常见 2 核 2G / 40G / 1M，Flexus 体验计划有 1 核 2G 起步档，企业认证额度通常更高。每周场次释放名额时去领，适合先跑通 WordPress、Node 小项目再决定买不买。",value:250,valueLabel:"0 元体验机 · 规格以专区为准",score:87,deadline:"2099-12-31",deadlineLabel:"场次制 · 以免费试用专区实时为准",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 华为云国内节点",elig:"实名认证 · 同一用户限领一次主赠机",hidden:"没有永久免费，赠机到期不自动续；超免费流量约按量计费，装环境 / 迁数据先估流量；下单页看清地域、带宽是否固定、自动续费有没有勾上；只走官网专区，任何要你提供账号密钥给第三方的代领都不要信、更不要交出自己的访问密钥。",url:"https://www.0597-e.com/show-912.html",verified:"2026-11 华为云免费申请路径核对"},
+ {cat:"frecloud",catLabel:"免费云服务器",title:"三大云免费试用横评：先领哪家、怎么叠最划算",provider:"阿里云 · 腾讯云 · 华为云",desc:"一页比清三家：时长看阿里云（额度制最长 3 个月、学生 1 年），单次配置看腾讯云蜂驰型（试用档给到高配、渠道可叠加），轻量开箱看华为云 Flexus。三家试用资格互相独立、且试用后一般仍可享新客首单价，正确顺序是三家轮着领、最后再买最顺手的那家。",value:350,valueLabel:"三家轮领 · 免费期拉到最长",score:93,deadline:"2099-12-31",deadlineLabel:"长期 · 各家规则独立计算",region:"cn shiming xinke",regionLabel:"🇨🇳 大陆直连 · 三大云官网",elig:"三家分别实名 + 产品新用户",hidden:"每家都认实名主体，别想多账号重复薅；免费机性能与付费机有差距，压测结果别直接当正式选型结论；每家到期时间不同，自己记日历提前迁移数据，别等释放了才想起来备份。",url:"https://cloud.tencent.com/developer/article/2659144",verified:"2026-11 三大云免费试用横评核对"},
+ {cat:"key",catLabel:"重点项目",title:"汇丰香港 HSBC One 开户优惠：维持结余领约 ¥270 现金奖赏",provider:"汇丰香港 · HSBC One",desc:"推广期 2026-11-01 至 12-31 在香港成功开立 HSBC One，开户后第 1–6 个历月在港元储蓄 / 往来账户维持六个月平均结余不少于 HK$30,000，可获一次性 HK$300 现金奖赏（约 ¥270），奖赏于 2027-09-30 或之前存入。链接为汇丰官方条款 PDF，先读细则再去。",value:270,valueLabel:"HK$300 · 约 ¥270 现金奖赏",score:84,deadline:"2026-12-31",deadlineLabel:"推广期至 2026-12-31 · 需维持结余 6 个月",region:"hk shiming",regionLabel:"🇭🇰 香港 · 需到港开户并符合资格",elig:"开户前 9 个月内未持有汇丰香港任何账户的新客户",hidden:"奖赏不是开户即得：要压 HK$30,000 平均结余满 6 个月、发放日账户仍有效且留有有效电邮；美国公民 / 居民 / 纳税人及汇丰职员不适用；每人只享一次；是否批核以汇丰为准，大陆居民需自行安排到港行程。",url:"https://www.hsbc.com.hk/content/dam/hsbc/hk/vam/pdf/HSBC_One_NTBWelcomeOffer_202611_TNC_SC.pdf",verified:"2026-11-01 汇丰官方条款核对"},
+ {cat:"key",catLabel:"重点项目",title:"GitHub Student Pack：学生认证领 83 项权益（含免费域名与云额度）",provider:"GitHub Education",desc:"13 岁以上、在读学位 / 文凭课程的学生，用学校邮箱或带日期的学生证 / 课表 / 在读证明完成认证，即可领学生包（2026-11 页面共 83 项）：GitHub Pro、Copilot Student、Codespaces 每月 180 小时、JetBrains 教育许可、1Password 2 年、免费 .me 域名 1 年、Azure 学生额度 100 美元（约 ¥710，限 18 岁以上）等，认证有效期 2 年可续。",value:1500,valueLabel:"83 项权益 · 含约 ¥710 云额度 + 免费域名",score:93,deadline:"2099-12-31",deadlineLabel:"长期 · 学生认证有效期 2 年",region:"shiming",regionLabel:"🌐 GitHub 申请 · 需学生身份验证",elig:"13 岁以上在读学生 · 个人 GitHub 账号",hidden:"不是大陆专属活动，是全球学生计划，大陆在校生凭真实学籍材料可申请、结果以 GitHub 审核为准；临近毕业的学年尽早申请；每项合作权益要单独兑换、期限各不同，Azure 等个别项有年龄与地区审核；GitHub 在大陆访问偶有不稳定，材料提前备好。",url:"https://devhunt.org/blog/github-student-pack-essentials",verified:"2026-11-04 学生包权益清单核对"},
+ {cat:"key",catLabel:"重点项目",title:"豆包学生优惠：认证后 2.5 倍免费额度 + 专业版 ¥38/月",provider:"字节跳动 · 豆包",desc:"豆包面向全国在校大学生（专科、本科、研究生）的学生特惠：完成学生认证后免费额度提升到 2.5 倍；专业版标准套餐原价 ¥68/月，学生连续包月 ¥38/月。入口在豆包电脑端：工作任务模式里发「我要领取学生优惠」，或设置 → 专业版订阅 → 右上角「学生权益」。",value:360,valueLabel:"2.5 倍额度 · 专业版每年省 ¥360",score:91,deadline:"2099-12-31",deadlineLabel:"长期 · 以豆包 App / 电脑端活动页为准",region:"cn shiming",regionLabel:"🇨🇳 大陆直连 · 豆包电脑端领取",elig:"在校大学生 · 需抖音账号做学生认证",hidden:"前置条件：豆包账号绑抖音、抖音先完成学生认证，材料用带注册章的学生证或学信网在线验证报告；一张身份证只能绑一个豆包账号；审核期间不能重复提交，信息一次填准；¥38 是连续包月价，不用了记得关自动续费。",url:"https://www.cnstock.com/commonDetail/759154",verified:"2026-08-13 上海证券报·中国证券网报道核对"},
+ {cat:"key",catLabel:"重点项目",title:"Oracle Always Free：永久免费云（Arm 2 核 12G + 200G 存储）",provider:"Oracle Cloud · Free Tier",desc:"海外云里少有的永久免费档：Always Free 含 Arm Ampere A1 合计 2 OCPU / 12GB 内存（2026-06 起由 4 核 24G 下调至此）、另可开 2 台 AMD 微型实例（各 1GB）、块存储合计 200GB；注册另送 30 天试用额度（300 美元，约 ¥2,130，仅部分国家 / 地区提供）。适合跑海外小站与练手项目。",value:800,valueLabel:"永久免费 Arm 2核12G · 另有约 ¥2,130 试用额",score:85,deadline:"2099-12-31",deadlineLabel:"Always Free 不限时 · 试用额 30 天",region:"shiming xinke",regionLabel:"🌐 海外云 · 主区域注册时选定、之后改不了",elig:"一人一个免费账户 · 需手机号 + 合资格银行卡验证",hidden:"注册必须用信用卡或功能类似信用卡的借记卡做身份验证，虚拟卡、一次性卡、预付卡、带 PIN 借记卡不接受，验证会有临时预授权冻结（一般 3–5 天解除、不是扣款）；Always Free 实例只能建在主区域；长期闲置会被回收（7 天内 CPU / 网络 / 内存利用率持续低于约 20%）；大陆访问为海外节点延迟，且能否拿到试用额以注册页当时可选国家 / 地区为准。",url:"https://stacksfree.com/blog/oracle-cloud-free-tier-guide-2026/",verified:"2026-09 依据 Oracle 官方文档的指南核对"},
+ {cat:"key",catLabel:"重点项目",title:"币安 $100 迎新礼包：最高 100 USDT 代币券（约 ¥710）· 仅限合资格地区",provider:"Binance · 币安官方公告",desc:"币安官方公告的新用户活动：活动期注册并完成身份认证的新用户，做充值与交易任务可赢最高 100 USDT 代币券（约 ¥710），先到先得、奖池发完即止，奖励在完成任务后 48 小时内以代币券发放、领取后 14 天内到期。注意：本条只作信息记录——币安官方未支持中国大陆居民参与此活动，大陆用户不要据此办理。",value:710,valueLabel:"最高 100 USDT 代币券 · 约 ¥710",score:60,deadline:"2099-12-31",deadlineLabel:"以币安官方公告的活动期为准 · 先到先得",region:"shiming xinke",regionLabel:"⚠️ 仅限合资格国家/地区 · 非大陆官方支持",elig:"身处合资格国家/地区并完成 KYC 的新用户",hidden:"官方条款写明：活动只对合格国家 / 地区且完成验证的用户开放，用户须自行确认所在地限制；通过联盟 / 推荐链接注册的不符合这期活动资格；代币券不是现金、不能提现，到期不补发；虚拟货币交易风险高且在大陆不受支持，身处大陆或资格不明就不要参与，更不要借用他人身份与地址绕过地区限制。",url:"https://www.binance.com/en-KZ/square/post/363000071099918",verified:"2026-11 币安官方公告条款核对"}
 ];
 var grid=document.getElementById('grid'), empty=document.getElementById('empty'), countText=document.getElementById('countText');
 var curCat='all';
@@ -305,7 +353,9 @@ function render(){
   countText.textContent='显示 '+list.length+' 条 · 已去重 · 已验大陆可用性 · 点按钮直达（微信内可打开）';
   document.getElementById('statActive').textContent=DEALS.length;
 }
-document.getElementById('cats').addEventListener('click',function(e){ var b=e.target.closest('.cat'); if(!b) return; document.querySelectorAll('.cat').forEach(function(c){c.classList.remove('active')}); b.classList.add('active'); curCat=b.dataset.cat; render(); });
+function setCat(c){ curCat=c; document.querySelectorAll('.cat').forEach(function(x){x.classList.toggle('active',x.dataset.cat===c)}); render(); document.getElementById('deals').scrollIntoView({behavior:'smooth'}); }
+document.getElementById('cats').addEventListener('click',function(e){ var b=e.target.closest('.cat'); if(!b) return; setCat(b.dataset.cat); });
+document.querySelectorAll('.newtile').forEach(function(t){ t.addEventListener('click',function(){ setCat(t.dataset.goto); }); });
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('sort').addEventListener('change',render);
 document.getElementById('region').addEventListener('change',render);
